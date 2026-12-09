@@ -1,20 +1,20 @@
 {
-  "name": "smart_drive_os",
-  "package": "smart-drive-os",
-  "version": "1.0.0",
-  "title": "مكتبة smart_drive_os — مكتبة smart_drive للغة APL للغة APL",
-  "description": "مكتبة smart_drive للغة APL. كلمات عربية للغة APL تلف حزمة smart_drive.",
-  "entry": "smart_drive_os_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "smart-drive-os"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "smart_drive_os"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-smart_drive_os"
+ "name": "smart_drive_os",
+ "package": "smart-drive-os",
+ "version": "1.0.0",
+ "title": "مكتبة smart_drive_os للغة APL",
+ "description": "مكتبة smart_drive للغة APL. كلمات عربية للغة APL تلف حزمة smart_drive.",
+ "entry": "smart_drive_os_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "smart-drive-os"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "smart_drive_os"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-smart_drive_os"
 }
